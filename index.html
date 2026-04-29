@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menstrual Wellness Leave · A Proposal · FreightSimple</title>
+<meta name="description" content="A proposal to formalize what FreightSimple already does informally — turn our existing 'take the time you need' culture into a named, visible benefit for the women on the team.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #4C62EA;
+    --blue-soft: #6B7EEE;
+    --blue-light: #EEF1FD;
+    --gold: #facc0b;
+    --dark: #1a1d23;
+    --white: #ffffff;
+    --off-white: #fafafa;
+    --muted: #6b7185;
+    --muted-soft: #9ea3b3;
+    --border: #e8eaf0;
+    --success: #1D9E75;
+    --font-display: 'Plus Jakarta Sans', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--font-body);
+    color: var(--dark);
+    background: var(--off-white);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 56px 48px;
+  }
+
+  /* Header */
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 48px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand img { width: 24px; height: 24px; }
+  .brand-name {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 15px;
+    letter-spacing: -0.01em;
+  }
+  .brand-name .slash { color: var(--muted-soft); font-weight: 400; margin: 0 6px; }
+  .brand-name .sub { color: var(--muted); font-weight: 500; }
+
+  /* Intro */
+  .label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--blue);
+    font-weight: 700;
+    margin-bottom: 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .label::after {
+    content: '';
+    width: 40px;
+    height: 1px;
+    background: var(--blue);
+    opacity: 0.4;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 20px;
+  }
+  h1 .accent { color: var(--blue); font-style: italic; }
+  .lede {
+    font-size: 17px;
+    color: var(--muted);
+    line-height: 1.65;
+    margin-bottom: 44px;
+    max-width: 680px;
+  }
+
+  /* Section */
+  section {
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    margin-bottom: 14px;
+    color: var(--dark);
+  }
+  h2 .num {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    color: var(--muted-soft);
+    font-weight: 600;
+    margin-right: 12px;
+    vertical-align: middle;
+  }
+  p {
+    font-size: 15px;
+    color: var(--dark);
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+  p strong { color: var(--dark); font-weight: 600; }
+
+  /* Policy card */
+  .policy-card {
+    background: var(--white);
+    border: 1.5px solid var(--border);
+    border-left: 4px solid var(--blue);
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin-top: 16px;
+  }
+  .policy-card h3 {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--blue);
+    margin-bottom: 18px;
+    font-family: var(--font-mono);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    font-size: 11px;
+  }
+  .policy-list {
+    list-style: none;
+    padding: 0;
+  }
+  .policy-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 24px;
+    font-size: 14.5px;
+    line-height: 1.55;
+  }
+  .policy-list li:last-child { border-bottom: none; }
+  .policy-list .label-col {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+    padding-top: 2px;
+  }
+  .policy-list .value-col { color: var(--dark); }
+  .policy-list .value-col strong { color: var(--dark); font-weight: 600; }
+
+  /* Pull quote */
+  .pull-quote {
+    background: var(--dark);
+    color: #fff;
+    padding: 32px 36px;
+    border-radius: 12px;
+    margin: 32px 0;
+    position: relative;
+  }
+  .pull-quote::before {
+    content: '"';
+    position: absolute;
+    top: 14px; left: 20px;
+    font-family: var(--font-display);
+    font-size: 54px;
+    color: var(--gold);
+    line-height: 1;
+    font-weight: 800;
+  }
+  .pull-quote p {
+    font-family: var(--font-display);
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.45;
+    color: #fff;
+    padding-left: 36px;
+    letter-spacing: -0.01em;
+  }
+
+  /* Compact stat row */
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 24px 0 32px;
+  }
+  .stat {
+    padding: 20px 22px;
+    background: var(--blue-light);
+    border-radius: 10px;
+  }
+  .stat-num {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--blue);
+    letter-spacing: -0.02em;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .stat-label {
+    font-size: 12px;
+    color: var(--dark);
+    line-height: 1.4;
+    font-weight: 500;
+  }
+
+  /* Precedent tags */
+  .precedents {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0 8px;
+  }
+  .precedent {
+    padding: 6px 12px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--dark);
+    font-family: var(--font-mono);
+  }
+  .precedent .country {
+    color: var(--muted-soft);
+    font-weight: 400;
+    margin-left: 4px;
+  }
+
+  /* Close */
+  .closing {
+    margin-top: 48px;
+    padding-top: 32px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  .closing strong { color: var(--dark); }
+  .sign-off {
+    margin-top: 20px;
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dark);
+    letter-spacing: -0.01em;
+  }
+
+  /* Footer */
+  .footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted-soft);
+    text-align: center;
+  }
+
+  @media (max-width: 640px) {
+    .page { padding: 32px 24px; }
+    h1 { font-size: 32px; }
+    .stats-row { grid-template-columns: 1fr; }
+    .policy-list li { grid-template-columns: 1fr; gap: 4px; }
+    .policy-card { padding: 22px 22px; }
+  }
+  @media print {
+    body { background: white; }
+    .page { padding: 20px; max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="brand">
+    <img src="./logo-icon.png" alt="FreightSimple">
+    <div class="brand-name">
+      FreightSimple <span class="slash">/</span> <span class="sub">People &amp; Culture Proposal</span>
+    </div>
+  </div>
+
+  <div class="label">A proposal · for discussion</div>
+  <h1>From "take the time you need"<br><span class="accent">to a benefit with a name.</span></h1>
+  <p class="lede">FreightSimple already tells us we can take time when we don't feel well — and that generosity is genuinely one of the things I love about working here. This proposal is about taking that culture one step further: turning what's already a kind, informal practice into a named, visible benefit for the women on the team. Not because what we have isn't good. Because making it formal is what makes it actually reach the people who need it.</p>
+
+  <!-- WHY -->
+  <section>
+    <h2><span class="num">/01</span>Why this, when we already have something good</h2>
+    <p>FreightSimple's existing wellness culture — "if you're not feeling well, take the time you need" — is, honestly, more than what most companies offer. I want to acknowledge that clearly before anything else. It comes from a real place of care, and we feel it.</p>
+    <p>But here's the honest part, speaking as one of the women on the team: <strong>informal benefits, the kind that depend on us asking, tend to be the ones we use the least.</strong> Not because we don't need them. Because asking carries a small cost that adds up — wondering if today "counts" as bad enough, worrying about looking like we're taking advantage, deciding whether to mention <em>why</em>, choosing a vague "not feeling well" over the truth. So the very people the policy is meant to help end up pushing through anyway, quietly, the way women have always been taught to.</p>
+    <p>For most of us, the first day of a cycle involves real physical discomfort. For a meaningful minority — those with endometriosis, PCOS, severe dysmenorrhea, or adenomyosis — it can be genuinely debilitating. And on those days, the last thing you want to do is craft a Slack message weighing how sick you sound.</p>
+    <p>What a <strong>named, formal benefit</strong> changes is exactly this friction. It moves the conversation from <em>"am I allowed to rest today?"</em> to <em>"this is a benefit the company gave me, and I'm using it."</em> Same outcome on paper. Completely different experience in practice.</p>
+  </section>
+
+  <!-- THE POLICY -->
+  <section>
+    <h2><span class="num">/02</span>What the formal version would look like</h2>
+    <p>Designed intentionally as an MVP — a clear, named version of what we already practice informally. Conservative, easy to implement, easy to evaluate after six months.</p>
+
+    <div class="policy-card">
+      <h3>Summary · at a glance</h3>
+      <ul class="policy-list">
+        <li>
+          <span class="label-col">What</span>
+          <span class="value-col"><strong>A half-day of paid leave</strong>, taken on the first day of a menstrual cycle.</span>
+        </li>
+        <li>
+          <span class="label-col">Who</span>
+          <span class="value-col">Any team member who menstruates. Self-declared eligibility — no documentation, no questions asked.</span>
+        </li>
+        <li>
+          <span class="label-col">How often</span>
+          <span class="value-col">Up to once per cycle (effectively, up to once per month).</span>
+        </li>
+        <li>
+          <span class="label-col">How to use it</span>
+          <span class="value-col"><strong>Honor system.</strong> The team member notifies their manager or the team on Slack the morning of, or as soon as reasonably possible. No approval required — this is a stated benefit, not a request.</span>
+        </li>
+        <li>
+          <span class="label-col">Compensation</span>
+          <span class="value-col"><strong>Fully paid</strong>, same as any regular working time. Does not deduct from PTO, sick leave, or any other balance.</span>
+        </li>
+        <li>
+          <span class="label-col">Documentation</span>
+          <span class="value-col">None. No medical certificate, no explanation, no justification required.</span>
+        </li>
+        <li>
+          <span class="label-col">Framing</span>
+          <span class="value-col">Communicated openly to the full team — including colleagues who don't menstruate — as a <strong>named, standing benefit</strong> in FreightSimple's wellness package. The shift from "ask if you need to" to "this exists for you" is the entire point.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SIGNAL -->
+  <section>
+    <h2><span class="num">/03</span>What changes when you give something a name</h2>
+    <div class="pull-quote">
+      <p>An unnamed benefit asks the woman to advocate for herself every time. A named benefit advocates for her once, and then keeps advocating, quietly, every month after that.</p>
+    </div>
+    <p>This is the part I most want to land. Right now, our policy lives in the goodwill of the leadership team — and that goodwill is real. But goodwill is invisible until it's tested, and women are very, very good at not testing things. We are taught from early on to read the room, to not be the difficult one, to wait until something is "really" bad before speaking up.</p>
+    <p>A named benefit removes that whole calculation. It says, in writing, before any of us has to feel bad enough to ask: <em>we see you, we expected this, we already decided.</em> That's a different feeling than permission. That's being thought of in advance.</p>
+    <p>And there's a second-order effect worth naming: the women who join FreightSimple in the future will read the handbook before they ever meet any of us. What they read there tells them, before day one, whether this is a place where their body will be treated as a fact or as an inconvenience. That signal is hard to send informally.</p>
+  </section>
+
+  <!-- PRECEDENTS -->
+  <section>
+    <h2><span class="num">/04</span>We wouldn't be first</h2>
+    <p>Menstrual leave policies are established practice in several countries and companies. FreightSimple would be joining a conservative middle of the precedent spectrum — not breaking ground, not catching up late.</p>
+
+    <div class="precedents">
+      <span class="precedent">Spain<span class="country"> · up to 3 days, by law (2023)</span></span>
+      <span class="precedent">Japan<span class="country"> · established by law, decades</span></span>
+      <span class="precedent">South Korea<span class="country"> · by law</span></span>
+      <span class="precedent">Indonesia<span class="country"> · by law</span></span>
+      <span class="precedent">Zomato<span class="country"> · 10 days / year</span></span>
+      <span class="precedent">Nike<span class="country"> · internal policy</span></span>
+      <span class="precedent">Future Super<span class="country"> · Australia, 6 days / year</span></span>
+      <span class="precedent">Modibodi<span class="country"> · Australia</span></span>
+    </div>
+    <p style="font-size: 13.5px; color: var(--muted); margin-top: 16px;">Our proposal is deliberately more modest than most of these examples — a single half-day per cycle, not multiple full days. We've designed it to be easy to implement, easy to justify, and easy to evaluate.</p>
+  </section>
+
+  <!-- COST -->
+  <section>
+    <h2><span class="num">/05</span>What it would cost us</h2>
+    <p>Honestly: very little.</p>
+
+    <div class="stats-row">
+      <div class="stat">
+        <div class="stat-num">~0.6%</div>
+        <div class="stat-label">of total team working time annually, assuming maximum usage</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">0 CAD</div>
+        <div class="stat-label">in tooling, admin, or compliance costs</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">1 line</div>
+        <div class="stat-label">added to the handbook · that's the operational lift</div>
+      </div>
+    </div>
+    <p style="font-size: 13.5px; color: var(--muted);">Math: ~10 team members who menstruate × 1 half-day per month × 12 months = 60 half-days = 30 full working days per year across the entire team. For a 20-person company, that's a fraction of a percent of total working time — and most team members won't use the maximum every month.</p>
+  </section>
+
+  <!-- WHAT IT ISN'T -->
+  <section>
+    <h2><span class="num">/06</span>What this policy <em>isn't</em></h2>
+    <p style="margin-bottom: 8px;"><strong>It is not a replacement for our existing wellness culture.</strong> The "take the time you need" practice we already have stays exactly as it is — for everyone, for any reason. This sits inside that culture, not in place of it.</p>
+    <p style="margin-bottom: 8px;"><strong>It is not medical leave.</strong> No certificate is required. It is not a performance concern. It is not a signal of anything other than that a person is having a difficult day in their body and has the support of the company to take a half-day of rest.</p>
+    <p style="margin-bottom: 8px;"><strong>It does not replace existing sick leave, PTO, or parental leave policies.</strong> It sits alongside them as a specific, named benefit.</p>
+    <p><strong>It is not a comment on gender roles or performance.</strong> It is a health benefit — full stop.</p>
+  </section>
+
+  <!-- REVIEW -->
+  <section>
+    <h2><span class="num">/07</span>Proposed review cadence</h2>
+    <p>Adopt the policy as-is for <strong>six months</strong>. At the end of that period, review together:</p>
+    <ul style="padding-left: 20px; margin-top: 10px;">
+      <li style="font-size: 14.5px; color: var(--dark); padding: 4px 0;">Is it being used? By roughly how many people?</li>
+      <li style="font-size: 14.5px; color: var(--dark); padding: 4px 0;">Has it affected team operations or project delivery in any measurable way?</li>
+      <li style="font-size: 14.5px; color: var(--dark); padding: 4px 0;">Has qualitative feedback from the team been positive, neutral, or mixed?</li>
+      <li style="font-size: 14.5px; color: var(--dark); padding: 4px 0;">Should it stay as-is, expand (e.g., full day, or flexibility across the cycle), or be refined?</li>
+    </ul>
+    <p style="margin-top: 14px;">Adjust based on what we learn. Nothing is permanent in v1 — the point is to start somewhere reasonable and let the team's experience guide where it goes.</p>
+  </section>
+
+  <!-- CLOSE -->
+  <div class="closing">
+    <p><strong>One last thing, just from me:</strong> I'm bringing this to you first because I genuinely don't want it to land as criticism. Working at FreightSimple has been one of the kindest professional experiences I've had, and the existing wellness culture is a big part of why. This proposal isn't about fixing something broken — it's about taking something that's already good and giving it a shape that lets it actually reach the women on the team who, left to ourselves, will keep pushing through. You'll know far better than I do how this will land with Chris and the rest of the leadership team, and I'd rather shape this together than bring a finished product that misreads the context. If it resonates, we can refine it. If it doesn't, no harm done — I'd still be glad for your thinking on it.</p>
+
+    <div class="sign-off">— Daniela</div>
+  </div>
+
+  <div class="footer">
+    Prepared by Daniela Perea · Marketing Lead · FreightSimple · April 2026
+  </div>
+
+</div>
+</body>
+</html>
